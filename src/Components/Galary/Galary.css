@@ -1,0 +1,103 @@
+/* --- GRID LAYOUT --- */
+.parent {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 equal columns */
+  grid-auto-rows: 180px; /* base row height */
+  gap: 12px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 10px;
+  background-color: transparent;
+}
+
+/* Default styles for all grid items */
+.parent > div {
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.parent > div:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.parent img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Individual div styling for mixed trendy look */
+.div9  { grid-column: span 3; grid-row: span 3; }
+.div10 { grid-column: span 3; grid-row: span 1; }
+.div11 { grid-column: span 3; grid-row: span 2; }
+.div12 { grid-column: span 3; grid-row: span 1; }
+.div13 { grid-column: span 3; grid-row: span 1; }
+.div14 { grid-column: span 3; grid-row: span 1; }
+.div15 { grid-column: span 3; grid-row: span 1; }
+.div16 { grid-column: span 3; grid-row: span 2; }
+.div17 { grid-column: span 3; grid-row: span 2; }
+
+/* --- CAROUSEL MODAL --- */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.carousel-img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+
+/* Close button (X) */
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.close:hover {
+  color: red;
+}
+
+/* Navigation arrows */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.3s;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+.prev:hover,
+.next:hover {
+  color: #ffcc00;
+}

@@ -1,0 +1,384 @@
+/* *{
+    transition-duration: 1s;
+    font-family: poppins;
+}
+
+.bodyy{
+    opacity: 0;
+    animation-name: navi;
+    animation-duration: 3s;
+    animation-delay: 4s;
+    animation-fill-mode: forwards;
+}
+
+.logo img{
+    height: 90px;
+    width: 250px;
+    margin-left: 100px;
+    cursor: pointer;
+    margin-top: 20px;
+      animation-name: navi;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  opacity: 0;
+  animation-fill-mode: forwards; 
+}
+
+h1{
+    color: whitesmoke;
+    width: 100%;
+    text-align:center;
+    background-color: black;
+}
+.text h4{
+    color: whitesmoke;
+    background-color: black;
+    margin-top: 2px;
+}
+
+.navbar {
+  display: flex;
+  color: aliceblue;
+  width: 100%;
+  align-items: center;  
+}
+
+#nav1 {
+  width: 50%;           
+  display: flex;
+  align-items: center; 
+}
+
+#nav2 {
+  width: 50%;           
+  display: flex;
+  justify-content: flex-end; 
+  gap: 45px;
+  animation-name: navi;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  opacity: 0;
+  animation-fill-mode: forwards;
+
+
+}
+
+
+@keyframes navi {
+
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+    
+    
+}
+
+.hero{
+  opacity: 0.75;
+  height: 900px;
+  width: auto;
+  animation-name: navi;
+  animation-duration: 3s;
+  animation-delay: 3s;
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.second{
+    width: auto;
+    height: 90px;
+    position: absolute;
+
+}
+
+.text{
+    color: aliceblue;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    top: 200px;
+    font-family: poppins;
+    opacity: 0.8;
+      animation-name: navi;
+  animation-duration: 2s;
+  animation-delay: 1s;
+  opacity: 0;
+  animation-fill-mode: forwards; 
+    
+}
+
+
+
+span{
+    cursor: pointer;
+}
+
+p{
+    color: aliceblue;
+    font-size: 40px;
+    text-align: center;
+     margin-top: -10px;
+}
+
+p img{
+    width: 500px;
+}
+#explore{
+ font-size: 18px;
+ margin-top: -40px;
+}
+
+button{
+    background-color: rgb(105, 137, 234);
+    height: 40px;
+    margin-top: -10px;
+    cursor: pointer;
+    border-radius: 70px;
+    position: absolute;
+    width: 120px;
+    margin-left: 340px;
+}
+
+.buts:hover{
+    background-color: royalblue;
+}
+
+.end h1{
+    position: absolute;
+    margin-top: 40px;
+}
+
+.thank{
+    height: 800px;
+}
+ 
+
+
+
+ */
+
+ /* Navbar container */
+.navbar {
+  position: relative;
+  border-radius: 50px;           /* stays on top while scrolling */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;              /* fixed height for logo space */
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+  padding: 0 2rem;
+  background-color:rgba(0, 0, 0, 0.386);  /* transparent background */
+  color: #fff;                    /* text color */
+  z-index: 100;                   /* above other content */
+  box-sizing: border-box;         /* include padding in width */
+}
+
+/* Logo placeholder */
+.nav1 {
+  width: 150px;                   /* reserve space for logo */
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  /* Add border for debugging if needed */
+  /* border: 1px dashed #fff; */
+}
+
+/* Nav links */
+.nav2 {
+  display: flex;
+  gap: 2rem;                      /* space between links */
+  align-items: center;
+}
+
+.nav2 span {
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.652);
+}
+
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/bgg.jpg") no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+}
+
+
+.nav1 img{
+    height: 80px;
+    margin-left: 70px;
+    margin-top: 10px;
+}
+.nav2 span img{
+    height: 35px;
+}
+
+
+.hero {
+  height: 1000px;
+  opacity: 0.7;
+top: 70px;       /* push down 200px */
+  left: 0;            /* optional horizontal positioning */
+}
+.creater-text p{
+    text-align: center;
+    font-size: 40px;
+}
+.creater{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.info {
+    margin-top: 90px;
+    font-size: 80px;
+
+}
+
+.hii p{
+    margin-top: -10px;
+}
+
+.idd{
+    font-size: 14px;
+    margin-top: -90px;
+    opacity: 0.6;
+}
+
+
+.g-text p{
+    text-align: center;
+    font-size: 40px;
+}
+.btns {
+    display: flex;
+    justify-content: center; /* centers items horizontally */
+    align-items: center;     /* centers items vertically if needed */
+    margin-top: 20px;        /* optional spacing */
+}
+
+.buts{
+    background-color: transparent;
+    border: solid 1px;
+    height: 40px;
+    margin-top: -10px;
+    cursor: pointer;
+    border-radius: 70px;
+    width: 60%;
+}
+
+.buts {
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease; /* smooth hover */
+}
+
+.buts:hover {
+    background-color: rgba(255, 255, 255, 0.552);
+    transform: scale(1.1);  /* grow 1.5x */
+    opacity: 0.7;
+}
+
+.end p{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.thank{
+    height: 500px;
+}
+
+
+.hii {
+  position: relative;  /* shifts without affecting layout flow */
+  top: 150px;          /* moves text down */
+  text-align: center;
+   z-index: 1;          /* make sure it's above the fixed background */
+  color: white;
+  font-size: 15px;        /* optional, for visibility */
+}
+
+.nav2 .gall{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.599);
+}
+
+
+
+@media(max-width : 800px){
+
+    .nav1 img{
+        height: 50px;
+        margin-left: 10px;
+}
+
+.nav2 span{
+    font-size: 10px;
+    margin-right: -20px;
+}
+
+.navbar{
+    justify-content: space-between;
+    height: 80px;
+}
+
+
+.nav2 span img{
+    height: 25px;
+}
+
+.creater-text p{
+    font-size: 25px;
+    margin-top: 50px;
+}
+
+.hero{
+    height: 900px;
+    position: relative;
+    width: 1000px;
+    overflow-x: hidden;
+
+}
+
+.g-text p{
+    font-size: 30px;
+}
+
+
+
+}
+
+@media(max-width : 400px){
+
+    .hero{
+    height: 700px;
+    position: relative;
+    width: 1000px;
+    overflow-x: hidden;
+
+}
+.nav2 .gall{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.599);
+    font-size: 12px;
+    margin-right: -20px;
+}
+
+}
+
+
+
+
